@@ -259,3 +259,12 @@
     max-width: 100%;
   }
 }
+@media (max-width: 768px) {
+  .hero img,
+  .hero-banner img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block;
+  }
+}

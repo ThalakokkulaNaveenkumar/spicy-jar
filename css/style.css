@@ -217,3 +217,39 @@
   padding: 0.1rem 0.45rem !important;
   border-radius: 999px !important;
 }
+/* Global mobile fix — prevents horizontal scrolling */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  header,
+  .navbar,
+  .cart-navbar,
+  .combo-navbar,
+  .contact-navbar {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    gap: 0.75rem;
+    padding: 0.9rem 4% !important;
+    box-sizing: border-box;
+  }
+
+  nav,
+  .nav-links,
+  header ul {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 0.65rem 1.1rem;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+}
