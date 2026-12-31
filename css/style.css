@@ -1,0 +1,219 @@
+/* Swiggy-style Floating Bottom Cart Bar */
+.floating-cart-bar {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%) translateY(120px);
+  width: calc(100% - 32px);
+  max-width: 520px;
+  background: linear-gradient(135deg, #1f1f1f, #141414);
+  border: 1.5px solid #f5b800;
+  border-radius: 14px;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7), 0 0 14px rgba(245, 184, 0, 0.25);
+  z-index: 2000;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.floating-cart-bar.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.floating-cart-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.floating-cart-count {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #f5b800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.floating-cart-total {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #f3efe6;
+}
+
+.floating-cart-btn {
+  background-color: #f5b800;
+  color: #111111;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 800;
+  padding: 9px 18px;
+  border-radius: 10px;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.floating-cart-btn:hover {
+  background-color: #e6ad00;
+  transform: scale(1.03);
+}
+
+/* Unified Navbar for ALL Spicy Jar pages */
+.navbar,
+.sj-navbar,
+.cart-navbar,
+.contact-navbar,
+.combo-navbar,
+.menu-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #141414;
+  border-bottom: 1px solid rgba(245, 184, 0, 0.25);
+  padding: 0 1.5rem;
+  height: 68px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-wrapper,
+.sj-nav-inner,
+.cart-nav-inner,
+.contact-nav-inner,
+.combo-nav-inner,
+.menu-nav-inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand-logo,
+.sj-brand,
+.cart-brand,
+.contact-brand,
+.combo-brand,
+.menu-brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 0.6rem !important;
+  text-decoration: none !important;
+  margin: 0 !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+}
+
+.brand-logo img,
+.sj-logo,
+.cart-logo,
+.contact-logo,
+.combo-logo,
+.menu-logo {
+  height: 36px !important;
+  width: auto !important;
+  max-width: 48px !important;
+  object-fit: contain;
+  display: block;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+
+.brand-logo span,
+.sj-brand-text,
+.cart-brand-text,
+.contact-brand-text,
+.combo-brand-text,
+.menu-brand-text {
+  font-size: 1.35rem !important;
+  font-weight: 700 !important;
+  color: #f5b800 !important;
+  white-space: nowrap;
+  margin: 0 !important;
+  line-height: 1;
+}
+
+.nav-links,
+.sj-nav-links,
+.cart-nav-links,
+.contact-nav-links,
+.combo-nav-links,
+.menu-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-left: auto;
+  list-style: none;
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.nav-links a,
+.sj-nav-links a,
+.cart-nav-links a,
+.contact-nav-links a,
+.combo-nav-links a,
+.menu-nav-links a {
+  color: #f3efe6;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.sj-nav-links a:hover,
+.sj-nav-links a.active,
+.cart-nav-links a:hover,
+.cart-nav-links a.active,
+.contact-nav-links a:hover,
+.contact-nav-links a.active,
+.combo-nav-links a:hover,
+.combo-nav-links a.active,
+.menu-nav-links a:hover,
+.menu-nav-links a.active {
+  color: #f5b800;
+}
+
+.cart-link,
+.sj-cart-btn,
+.cart-cart-btn,
+.contact-cart-btn,
+.combo-cart-btn,
+.menu-cart-btn {
+  background-color: #d9381e !important;
+  color: #fff !important;
+  padding: 0.45rem 0.95rem !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.45rem !important;
+  text-decoration: none !important;
+}
+
+.cart-badge,
+.cart-link span,
+.sj-cart-btn span,
+.cart-cart-btn span,
+.contact-cart-btn span,
+.combo-cart-btn span,
+.menu-cart-btn span {
+  background: #f5b800 !important;
+  color: #141414 !important;
+  font-size: 0.78rem !important;
+  font-weight: 800 !important;
+  padding: 0.1rem 0.45rem !important;
+  border-radius: 999px !important;
+}

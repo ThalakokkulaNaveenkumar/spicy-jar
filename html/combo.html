@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combos — Spicy Jar</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/combo.css" />
+</head>
+<body class="combo-body">
+  <header class="navbar">
+  <div class="nav-wrapper">
+    <a href="home.html" class="brand-logo">
+      <img src="../images/logo.png" alt="Spicy Jar Logo" />
+      <span>Spicy Jar</span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="combo.html">Combos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <a href="cart.html" class="cart-link">
+            Cart <span id="cart-count" class="cart-badge">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <main class="combo-page">
+    <section class="combo-hero">
+      <span class="hero-badge">Save up to 15% on Curated Boxes</span>
+      <h1>Telangana Combo Zone</h1>
+      <p>Handpicked bundles of homemade pickles and traditional podis—freshly packed, leak-proof, and priced for better value.</p>
+    </section>
+
+    <section class="combo-controls">
+      <div class="search-wrap">
+        <input type="text" id="combo-search" placeholder="Search combos (e.g., seafood, podi, starter)..." />
+      </div>
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active" data-category="all">All Combos</button>
+        <button type="button" class="filter-btn" data-category="veg">Veg Combos</button>
+        <button type="button" class="filter-btn" data-category="nonveg">Non-Veg Combos</button>
+        <button type="button" class="filter-btn" data-category="powder">Spice Powders</button>
+        <button type="button" class="filter-btn" data-category="family">Starter &amp; Family</button>
+      </div>
+    </section>
+
+    <section id="combo-grid" class="combo-sections"></section>
+    <p id="no-results" class="no-results" hidden>No combos match your search. Try another keyword or filter.</p>
+
+    <section class="trust-strip">
+      <div class="trust-item">
+        <h3>Freshly Packed</h3>
+        <p>Sealed on order in small batches to lock in authentic aroma.</p>
+      </div>
+      <div class="trust-item">
+        <h3>Leak-Proof Delivery</h3>
+        <p>Double-secured jars and cushioning designed for safe transit.</p>
+      </div>
+      <div class="trust-item">
+        <h3>Better Bundle Value</h3>
+        <p>Save roughly 10–15% compared to buying individual jars.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/combo.js"></script>
+</body>
+</html>

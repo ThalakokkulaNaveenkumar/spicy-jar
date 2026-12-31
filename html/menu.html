@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Spicy Jar</title>
+  <link rel="stylesheet" href="../css/common.css" />
+  <link rel="stylesheet" href="../css/menu.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="home.html" class="brand-logo">
+        <img src="../images/logo.png" alt="Spicy Jar Logo" />
+        <span>Spicy Jar</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="combo.html">Combos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="cart.html" class="cart-link">
+              Cart <span id="cart-count" class="cart-badge">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container menu-section">
+    <div class="menu-header">
+      <h1 class="section-title">Our Pickle Menu</h1>
+      <p class="section-subtitle">Explore handcrafted vegetarian and non-vegetarian pickles made in small batches.</p>
+    </div>
+
+    <div class="menu-controls">
+      <input
+        type="text"
+        id="search-input"
+        class="search-input"
+        placeholder="Search pickles (e.g., Mango, Chicken, Gongura)..."
+      />
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active" data-category="all">All Products</button>
+        <button type="button" class="filter-btn" data-category="veg">Veg Pickles</button>
+        <button type="button" class="filter-btn" data-category="nonveg">Non-Veg Pickles</button>
+        <button type="button" class="filter-btn" data-category="mixed">Mixed</button>
+        <button type="button" class="filter-btn" data-category="powder">Spice Powders</button>
+      </div>
+    </div>
+
+    <div id="menu-grid" class="product-grid"></div>
+    <p id="no-results" class="no-results" hidden>No pickles found matching your search.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Spicy Jar</strong>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart — Spicy Jar</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/cart.css" />
+</head>
+<body class="cart-body">
+<header class="navbar">
+  <div class="nav-wrapper">
+    <a href="home.html" class="brand-logo">
+      <img src="../images/logo.png" alt="Spicy Jar Logo" />
+      <span>Spicy Jar</span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="combo.html">Combos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <a href="cart.html" class="cart-link">
+            Cart <span id="cart-count" class="cart-badge">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="cart-page">
+    <section class="cart-hero">
+      <span class="hero-badge">Freshly Packed on Order</span>
+      <h1>Your Shopping Cart</h1>
+      <p>Review your pickles, podis, and combo boxes before placing your order.</p>
+    </section>
+
+    <!-- Empty State -->
+    <section id="empty-cart" class="empty-cart" hidden>
+      <h2>Your cart is empty</h2>
+      <p>Explore our homemade Andhra pickles, podis, and curated combo boxes.</p>
+      <div class="empty-actions">
+        <a href="menu.html" class="btn-gold">Browse Menu</a>
+        <a href="combo.html" class="btn-outline">View Combos</a>
+      </div>
+    </section>
+
+    <!-- Cart Content -->
+    <section id="cart-layout" class="cart-layout">
+      <!-- Left: Cart Items -->
+      <div class="cart-items-wrap">
+        <div class="cart-items-header">
+          <h2>Items in Cart</h2>
+          <button type="button" id="clear-cart-btn" class="clear-btn">Clear Cart</button>
+        </div>
+        <div id="cart-items" class="cart-items-list"></div>
+      </div>
+
+      <!-- Right: Order Summary & Checkout -->
+      <aside class="cart-summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="summary-subtotal">₹0</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery</span>
+          <span id="summary-delivery">₹0</span>
+        </div>
+        <p id="free-delivery-note" class="delivery-note"></p>
+
+        <div class="summary-divider"></div>
+
+        <div class="summary-row summary-total">
+          <span>Total</span>
+          <span id="summary-total">₹0</span>
+        </div>
+
+        <div class="checkout-fields">
+          <label for="cust-name">Full Name</label>
+          <input type="text" id="cust-name" placeholder="Enter your name" required />
+
+          <label for="cust-phone">Phone Number</label>
+          <input type="tel" id="cust-phone" placeholder="+91 XXXXX XXXXX" required />
+
+          <label for="cust-address">Delivery Address</label>
+          <textarea id="cust-address" rows="3" placeholder="House no, street, area, city, pincode" required></textarea>
+        </div>
+
+        <button type="button" id="checkout-btn" class="checkout-btn">Order via WhatsApp</button>
+        <p class="checkout-hint">Your order details will open pre-filled in WhatsApp for quick confirmation.</p>
+      </aside>
+    </section>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/cart-page.js"></script>
+</body>
+</html>

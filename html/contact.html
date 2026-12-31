@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Spicy Jar</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/contact.css" />
+</head>
+<body class="contact-body">
+<header class="navbar">
+  <div class="nav-wrapper">
+    <a href="home.html" class="brand-logo">
+      <img src="../images/logo.png" alt="Spicy Jar Logo" />
+      <span>Spicy Jar</span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="combo.html">Combos</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li>
+          <a href="cart.html" class="cart-link">
+            Cart <span id="cart-count" class="cart-badge">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="contact-page">
+    <section class="contact-hero">
+      <span class="hero-badge">We'd Love to Hear From You</span>
+      <h1>Contact Spicy Jar</h1>
+      <p>Questions about bulk orders, custom gift boxes, delivery timelines, or ingredients? Reach out anytime.</p>
+    </section>
+
+    <section class="contact-grid">
+      <!-- Left: Contact Info Cards -->
+      <div class="contact-info">
+        <div class="info-card">
+          <h3>Phone &amp; WhatsApp</h3>
+          <p id="contact-phone">+91 93462 31922</p>
+          <a id="whatsapp-link" href="#" target="_blank" rel="noopener" class="info-action-btn">Chat on WhatsApp</a>
+        </div>
+
+        <div class="info-card">
+          <h3>Email</h3>
+          <p id="contact-email">orders@spicyjar.in</p>
+          <span class="info-sub">Replies typically within 24 hours</span>
+        </div>
+
+        <div class="info-card">
+          <h3>Kitchen &amp; Dispatch</h3>
+          <p id="contact-address">Hyderabad, Telangana, India</p>
+          <span class="info-sub">Freshly packed in small batches</span>
+        </div>
+
+        <div class="info-card">
+          <h3>Support Hours</h3>
+          <p>Mon – Sat: 9:00 AM – 8:00 PM</p>
+          <span class="info-sub">Sunday: Closed</span>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="contact-form-card">
+        <h2>Send Us a Message</h2>
+        <form id="contact-form" action="https://formspree.io/f/mzegkqyy" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Inquiry Type</label>
+            <select id="subject" name="subject">
+              <option value="order">Order Support</option>
+              <option value="bulk">Bulk / Event Order</option>
+              <option value="custom">Custom Combo / Gifting</option>
+              <option value="feedback">Feedback / Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+          <p id="form-status" class="form-status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>
